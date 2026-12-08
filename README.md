@@ -2,14 +2,6 @@
 **Minecraft Java Edition — 26.3**
 
 ---
-# FURNITURE
+# CHRISTMAS
 
-- Chairs
-- Fancy Chairs (fancier chairs soon)
-- Stools
-- School Desk
-- Lamp
-- Tall lamp (taller lamps soon?)
-- Rubbish Bin (Trash Can)
-- Cookie Jar
-- Nightstands
+- elf plushies
