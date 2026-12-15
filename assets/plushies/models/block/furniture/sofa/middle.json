@@ -1,0 +1,50 @@
+{
+	"format_version": "26.3",
+	"credit": "Created by Maltsburg",
+	"parent": "plushies:block/furniture/parent",
+	"textures": {
+		"0": "block/white_shulker_box",
+		"particle": "block/white_shulker_box"
+	},
+	"elements": [
+		{
+			"from": [3.95667, 1.87, 0],
+			"to": [15.95667, 5.07, 16],
+			"rotation": {"x": 90, "y": 89.5, "z": 90, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [16, 3, 4, 6.2], "texture": "#0", "tintindex": 0},
+				"east": {"uv": [0, 3, 16, 6.2], "texture": "#0", "tintindex": 0},
+				"south": {"uv": [12, 3, 0, 6.2], "texture": "#0", "tintindex": 0},
+				"west": {"uv": [16, 3, 0, 6.2], "texture": "#0", "tintindex": 0},
+				"up": {"uv": [4, 16, 16, 0], "texture": "#0", "tintindex": 0},
+				"down": {"uv": [2, 16, 14, 0], "texture": "#0", "tintindex": 0}
+			}
+		},
+		{
+			"from": [3.95667, 5.07, 0],
+			"to": [16.95667, 8.07, 16],
+			"rotation": {"x": 90, "y": 89.5, "z": 90, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [16, 0, 3, 3], "texture": "#0", "tintindex": 0},
+				"east": {"uv": [0, 0, 16, 3], "texture": "#0", "tintindex": 0},
+				"south": {"uv": [13, 0, 0, 3], "texture": "#0", "tintindex": 0},
+				"west": {"uv": [16, 0, 0, 3], "texture": "#0", "tintindex": 0},
+				"up": {"uv": [3, 0, 16, 16], "texture": "#0", "tintindex": 0},
+				"down": {"uv": [3, 16, 16, 0], "texture": "#0", "tintindex": 0}
+			}
+		},
+		{
+			"from": [-0.21048, 2.02871, 0],
+			"to": [3.78952, 18.02871, 16],
+			"rotation": {"x": 90, "y": 87.5, "z": 90, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [4, 0, 0, 16], "texture": "#0", "tintindex": 0},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#0", "tintindex": 0},
+				"south": {"uv": [16, 0, 12, 16], "texture": "#0", "tintindex": 0},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#0", "tintindex": 0},
+				"up": {"uv": [0, 0, 4, 16], "texture": "#0", "tintindex": 0},
+				"down": {"uv": [0, 16, 4, 0], "texture": "#0", "tintindex": 0}
+			}
+		}
+	]
+}

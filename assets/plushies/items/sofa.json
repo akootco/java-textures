@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "plushies:block/furniture/sofa/single",
+      "tints": [ { "type": "minecraft:dye", "default": -1 }]},
+    "cases": [
+      {"when": "left", "model": {"type": "model", "model": "plushies:block/furniture/sofa/left","tints": [ { "type": "minecraft:dye", "default": -1 } ]}},
+      {"when": "middle", "model": {"type": "model", "model": "plushies:block/furniture/sofa/middle","tints": [ { "type": "minecraft:dye", "default": -1 } ]}},
+      {"when": "right", "model": {"type": "model", "model": "plushies:block/furniture/sofa/right","tints": [ { "type": "minecraft:dye", "default": -1 } ]}}
+    ]
+  }
+}
