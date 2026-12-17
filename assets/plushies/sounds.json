@@ -56,5 +56,6 @@
   "tug_boat": {"sounds": [{"name": "plushies:tug_boat", "stream": true, "volume": 0.5}]},
   "core": {"sounds": [{"name": "plushies:core", "stream": true, "volume": 0.5}]},
   "smoke_alarm": {"sounds": [{"name": "plushies:smoke_alarm", "stream": true}],"subtitle": "*beep*"},
-  "fail": {"sounds": [{"name": "plushies:fail", "stream": true}]}
+  "fail": {"sounds": [{"name": "plushies:fail", "stream": true}]},
+  "blind": {"sounds": [{"name": "plushies:blind", "stream": true, "volume": 0.7}]}
 }
