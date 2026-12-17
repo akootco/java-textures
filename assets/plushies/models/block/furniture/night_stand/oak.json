@@ -4,9 +4,9 @@
 	"parent": "plushies:block/furniture/parent",
 	"textures": {
 		"material": "block/stripped_oak_log",
+		"particle": "block/oak_log",
 		"material2": "block/oak_log",
-		"handle": "block/gold_block",
-		"particle" : "#material2"
+		"handle": "block/gold_block"
 	},
 	"elements": [
 		{
@@ -14,12 +14,12 @@
 			"to": [14.98, 3, 14.905],
 			"rotation": {"angle": 0, "axis": "y", "origin": [1, -12, 1]},
 			"faces": {
-				"north": {"uv": [2.02, 1, 15.975, 2], "texture": "#material"},
-				"east": {"uv": [1.97, 1, 15.8, 2], "texture": "#material"},
-				"south": {"uv": [0.02, 1, 13.975, 2], "texture": "#material"},
-				"west": {"uv": [0.07, 1, 13.9, 2], "texture": "#material"},
-				"up": {"uv": [0.02, 0.07, 13.975, 13.9], "texture": "#material"},
-				"down": {"uv": [0.02, 1.97, 13.975, 15.8], "texture": "#material"}
+				"north": {"uv": [2.02, 1, 15.975, 2], "texture": "#material", "tintindex": 0},
+				"east": {"uv": [1.97, 1, 15.8, 2], "texture": "#material", "tintindex": 0},
+				"south": {"uv": [0.02, 1, 13.975, 2], "texture": "#material", "tintindex": 0},
+				"west": {"uv": [0.07, 1, 13.9, 2], "texture": "#material", "tintindex": 0},
+				"up": {"uv": [0.02, 0.07, 13.975, 13.9], "texture": "#material", "tintindex": 0},
+				"down": {"uv": [0.02, 1.97, 13.975, 15.8], "texture": "#material", "tintindex": 0}
 			}
 		},
 		{
@@ -40,12 +40,12 @@
 			"to": [16, 16, 16],
 			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 1], "texture": "#material"},
-				"east": {"uv": [0, 0, 16, 1], "texture": "#material"},
-				"south": {"uv": [0, 0, 16, 1], "texture": "#material"},
-				"west": {"uv": [0, 0, 16, 1], "texture": "#material"},
-				"up": {"uv": [0, 0, 16, 16], "texture": "#material"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#material"}
+				"north": {"uv": [0, 0, 16, 1], "texture": "#material", "tintindex": 0},
+				"east": {"uv": [0, 0, 16, 1], "texture": "#material", "tintindex": 0},
+				"south": {"uv": [0, 0, 16, 1], "texture": "#material", "tintindex": 0},
+				"west": {"uv": [0, 0, 16, 1], "texture": "#material", "tintindex": 0},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#material", "tintindex": 0},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#material", "tintindex": 0}
 			}
 		},
 		{
@@ -105,12 +105,12 @@
 			"to": [12.5, 14, 1.5],
 			"rotation": {"angle": 0, "axis": "y", "origin": [13, 13, 0.5]},
 			"faces": {
-				"north": {"uv": [0, 0, 12, 4], "texture": "#material"},
-				"east": {"uv": [0, 0, 1, 4], "texture": "#material"},
-				"south": {"uv": [0, 0, 12, 4], "texture": "#material"},
-				"west": {"uv": [0, 0, 1, 4], "texture": "#material"},
-				"up": {"uv": [0, 0, 12, 1], "texture": "#material"},
-				"down": {"uv": [0, 0, 12, 1], "texture": "#material"}
+				"north": {"uv": [0, 0, 12, 4], "texture": "#material", "tintindex": 0},
+				"east": {"uv": [0, 0, 1, 4], "texture": "#material", "tintindex": 0},
+				"south": {"uv": [0, 0, 12, 4], "texture": "#material", "tintindex": 0},
+				"west": {"uv": [0, 0, 1, 4], "texture": "#material", "tintindex": 0},
+				"up": {"uv": [0, 0, 12, 1], "texture": "#material", "tintindex": 0},
+				"down": {"uv": [0, 0, 12, 1], "texture": "#material", "tintindex": 0}
 			}
 		},
 		{

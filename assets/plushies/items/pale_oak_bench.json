@@ -4,12 +4,16 @@
     "property": "custom_model_data",
     "fallback": {
       "type": "model",
-      "model": "plushies:block/furniture/bench/pale_oak/single"
-    },
+      "model": "plushies:block/furniture/bench/pale_oak/single","tints": [
+        {"type": "minecraft:dye", "default": -1}]
+},
     "cases": [
-      {"when": "left", "model": {"type": "model", "model": "plushies:block/furniture/bench/pale_oak/left"}},
-      {"when": "middle", "model": {"type": "model", "model": "plushies:block/furniture/bench/pale_oak/middle"}},
-      {"when": "right", "model": {"type": "model", "model": "plushies:block/furniture/bench/pale_oak/right"}}
+      {"when": "left", "model": {"type": "model", "model": "plushies:block/furniture/bench/pale_oak/left","tints": [
+        {"type": "minecraft:dye", "default": -1}]}},
+      {"when": "middle", "model": {"type": "model", "model": "plushies:block/furniture/bench/pale_oak/middle","tints": [
+        {"type": "minecraft:dye", "default": -1}]}},
+      {"when": "right", "model": {"type": "model", "model": "plushies:block/furniture/bench/pale_oak/right","tints": [
+        {"type": "minecraft:dye", "default": -1}]}}
     ]
   }
 }
