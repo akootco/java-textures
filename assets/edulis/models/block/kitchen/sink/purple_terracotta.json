@@ -1,0 +1,6 @@
+{
+	"format_version": "26.3",
+	"credit": "Created by Maltsburg",
+	"parent": "edulis:block/kitchen/sink/terracotta",
+	"textures": {"material": "block/purple_terracotta"}
+}

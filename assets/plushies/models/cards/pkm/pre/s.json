@@ -1,0 +1,6 @@
+{
+	"format_version": "26.3",
+	"credit": "Created by Maltsburg",
+	"parent": "plushies:cards/pkm/card",
+	"textures": {"front": "plushies:item/cards/pkm/pre/s"}
+}

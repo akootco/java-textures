@@ -1,0 +1,57 @@
+{
+	"format_version": "26.3",
+	"credit": "Created by Maltsburg",
+	"texture_size": [16, 24],
+	"textures": {
+		"particle": "plushies:item/cards/pkm/back",
+		"front": "plushies:item/cards/pkm/back",
+		"back": "plushies:item/cards/pkm/back"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 8],
+			"to": [10, 6, 8],
+			"rotation": {"x": 0, "y": -180, "z": 0, "origin": [8, 3, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#front"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#back"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 6.5, 0]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 6.5, 0]
+		},
+		"firstperson_righthand": {
+			"rotation": [-21.46, -28.86, -5.97],
+			"translation": [0, 9.25, 0]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-21.46, -28.86, -5.97],
+			"translation": [0, 9.25, 0]
+		},
+		"ground": {
+			"translation": [0, 5.75, 0]
+		},
+		"gui": {
+			"translation": [0, 12.5, 0],
+			"scale": [2.5, 2.5, 2.5]
+		},
+		"head": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 14.25, 0]
+		},
+		"fixed": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 14.5, -0.25],
+			"scale": [3, 3, 3]
+		},
+		"on_shelf": {
+			"translation": [0, 5, 0],
+			"scale": [3, 3, 3]
+		}
+	}
+}
