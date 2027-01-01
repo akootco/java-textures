@@ -21,6 +21,11 @@
         0.5
       ]
     },
+    "head": {
+      "rotation": [0, 180, 0],
+      "translation": [0, 16, 0],
+      "scale": [3, 3, 3]
+    },
     "thirdperson_lefthand": {
       "rotation": [
         45,

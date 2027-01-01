@@ -71,6 +71,11 @@
       "translation": [18.375, -18, 0],
       "scale": [6, 6, 6]
     },
+    "head": {
+      "rotation": [0, 180, 0],
+      "translation": [0, 16, 0],
+      "scale": [4, 4, 4]
+    },
     "fixed": {
       "rotation": [
         0,
